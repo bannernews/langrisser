@@ -1278,6 +1278,21 @@ var persItemDat = [
         "ОЗ & МЗАЩ +5%. Дальность эффекта команды всех ваших талантов и навыков увеличивается на 1. После совершения действия накладывает «наносимый урон увеличивается на 15%» на 2 союзников в радиусе 1 клетки. Длится 1 ход.",
         "HP & MDEF +5%. Command range from talent and skills +1. After taking action, grants 2 allies within 1 block 'Damage Dealt+15%'. Lasts 1 turn."
     ],
+	[
+        "Лэйд",
+        "Laird",
+        "Глобал - 25.02.2027",
+        "Global - 25.02.2027",
+        "body",
+        "437",
+        "",
+        "",
+        "65",
+        "",
+        "",
+        "ОЗ +10%. Перед активным вступлением в бой, за каждую перемещенную клетку получаемый урон снижается на 5% (максимум 15%). При использовании [Резонанс Души Дракона], если на поле боя есть союзный Леон, время восстановление следующего используемого вами и Леоном навыка сократиться на 5.",
+        "HP +10%. Before actively engaging in combat, damage taken is reduced by 5% for each tile moved (up to a maximum of 15%). When using [Dragon Soul Resonance], if an allied Leon is present on the battlefield, the cooldown of the next skill used by either you and Leon is reduced by 5."
+    ],
     [
         "Лэндиус",
         "Landius",

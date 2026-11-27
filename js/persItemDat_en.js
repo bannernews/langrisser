@@ -1098,6 +1098,21 @@ var persItemDat = [
         "ИНТ +10%. Когда состоит из смешанного войска, на героя не действует штрафы за мобильность на местности. Перед атакой и нанесением урона герой наносит фиксированный урон, равный 0.5х МЗАЩ 1 раз.",
         "INT +10%. When this unit is Mixed Forces, its movement type is considered Terrain Master. Before actively dealing damage, deal 1 instance of fixed damage equal to 0.5x Hero's MDEF."
     ],
+	[
+        "Лэйд",
+        "Laird",
+        "Глобал - 25.02.2027",
+        "Global - 25.02.2027",
+        "body",
+        "437",
+        "",
+        "",
+        "65",
+        "",
+        "",
+        "ОЗ +10%. Перед активным вступлением в бой, за каждую перемещенную клетку получаемый урон снижается на 5% (максимум 15%). При использовании [Резонанс Души Дракона], если на поле боя есть союзный Леон, время восстановление следующего используемого вами и Леоном навыка сократиться на 5.",
+        "HP +10%. Before actively engaging in combat, damage taken is reduced by 5% for each tile moved (up to a maximum of 15%). When using [Dragon Soul Resonance], if an allied Leon is present on the battlefield, the cooldown of the next skill used by either you and Leon is reduced by 5."
+    ],
     [
         "Ламбда",
         "Lambda",
