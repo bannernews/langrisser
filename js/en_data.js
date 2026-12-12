@@ -3630,7 +3630,7 @@ var dataTable = [
         "Мил",
         "Shrine Maiden of Justice",
         "Damage increases by (15%, 20%, 25%, 30%).<br>At the end of the effect, can summon [Angel of Justice] to hero location: 'After allies within 3 tiles around [Angel of Justice] enter battle, restore their HP equal to 2x the caster's INT.'; If there is already an allied [Angel of Justice] on the field, can move it to hero location. ([Trigger Cooldown] requires an interval of 2 rounds before it can be used again).<br>It is considered that range of [Angel of Justice] is within the range of hero skills, and ranged soldiers will attack together. At the end of the effect, if in 1 circle around [Angel of Justice], gains 1 layer of [Spiritual Perception]: '[Angel of Justice] range +2, intelligence increased by 5%, damage skill recovery time decreased by 1 round (can be stacked, max 3, 4, 5, 5 stacks, cannot be dispelled)'.",
-        "Global - 08.10.2026",
+        "Hierophant's Diadem",
         "шапка",
         "364",
         "",
@@ -11790,7 +11790,7 @@ var dataTable = [
         "Мил",
         "Core of the Carnage",
         "When using skills they do not cooldown but instead the hero gains a layer of [Overheat] equal to the skill's cooldown time. For each layer of [Overheat], the damage dealt increases by (3, 4, 5, 6)%, up to a maximum of (15, 20, 25, 30)%. Cannot be immune or dispel.<br>At the end of the action, if skills have not been used, loses 1 layer of [Overheat]. When receiving 5 layers of [Overheat], immediately gains [Overload] for 1 turn (cannot be immune or removed): Ignores 15% of the enemy's DEF; when using skills they go on cooldown and also gain [Overheat]. When losing [Overload], 5 layers of [Overheat] will be removed.",
-        "Global - 23.07.2026",
+        "Idol's Shackles",
         "шапка",
         "583",
         "",
@@ -11841,7 +11841,7 @@ var dataTable = [
         "Мил",
         "Vision of Equilibrium",
         "ATK and DEF increase by (10, 13, 16, 20)%.<br>Has the effect of [Comradeship] and [Command]: If an ally with the effect of [Comradeship] is within 3 tiles of another ally with the effect of [Comradeship] then for each such ally ATK and INT increase by 10% (up to 20%). Cannot be immune or removed.<br>At the start of the turn, casts [Comradeship] on nearby allies until there are 3 allies with the effect of [Comradeship]. At the end of the turn, you can choose any ally with the effect of [Comradeship] (including yourself) and teleport them to another ally with the effect of [Comradeship] within 7 tiles of the target. (Cooldown CD: This skill can be used again after (4, 3, 2, 2) turns, and the stat increase effect of the command skill cannot be used simultaneously with other command skills.)",
-        "Global - 10.09.2026",
+        "Watcher's Blade",
         "оружие",
         "437",
         "107",
@@ -11892,7 +11892,7 @@ var dataTable = [
         "Т",
         "Glory of Dawn",
         "ATK and DEF increase by (10, 15, 20, 25)%.<br>Before using an active skill, gains [Brilliance]: immunity and reflect 'unable to use active skills' effect, lasts 1 turn, cannot be dispell. When gaining [Brilliance] again, its duration is refreshed and the duration is increased by 1 turn (maximum 5). If the skill deals damage to an enemy, the duration of the buffs on the hero does not decrease and can move another 3 tiles and attack again. (Cooldown: the effect of the repeated action can occur again after (4, 3, 2, 2) turns).",
-        "Global - 05.11.2026",
+        "Wisewing Crown",
         "шапка",
         "583",
         "",
@@ -11943,7 +11943,7 @@ var dataTable = [
         "Т",
         "Chasm of the Damned",
         "ATK increases by (10, 15, 20, 25)%.<br>At the end of the turn, if hero is in the [danger zone], he gets 'ignores the guard effect when actively attacking' and [death pact] for 1 turn: cannot be targeted by normal attacks and enemy skills. This effect is removed when taking damage or entering combat. When removed, a repeated action is received and the number of turns of buffs on the hero does not decrease. The repeated action is triggered only once per round. Both received effects cannot be removed. (trigger cooldown: can be triggered again after (4, 3, 2, 2) turns).",
-        "Global - 13.08.2026",
+        "Darkfeather Revival",
         "шапка",
         "583",
         "",
@@ -12147,7 +12147,7 @@ var dataTable = [
         "Мил",
         "Conqueror's Ambition",
         "ATK and DEF increase by (10, 15, 20, 25)%.<br>At the end of the action can target one enemy on the battlefield and apply the effect of [Final Tribunal] to him for 2 turns: If the enemy attacks anyone other than Rapier with a skill he lose 5 buffs before the battle (trigger cooldown is (4, 3, 2, 2) turns).<br>If any ally enters into battle with an enemy who has [Final Tribunal], before the battle Rapier is teleported to the nearest empty tile near this ally and if she has already acted this turn, she gets a act again (can only occur once per turn).<br>[Final Tribunal] cannot be removed or blocked. When Rapier fights an enemy with this effect he cannot attack first and cannot activate lethal damage resistance (the inability to activate lethal damage resistance only applies in PVP modes).",
-        "Global - 03.12.2026",
+        "Neo-Imperial Warcleaver",
         "оружие",
         "437",
         "107",
@@ -39216,7 +39216,7 @@ var builds = [
         "Часы",
         "3",
         "2",
-        "Страж печати,Кипящая чешуя,Оружие 9",
+        "Страж печати,Кипящая чешуя,Великий клинок забвения",
         "Броня родовой магии,Доспехи хранителя,Боевая броня Эола",
         "Ярость Тюра,Маска вампира",
         "Лезвие воспоминаний,Крылатые щитки на голень",
@@ -40792,7 +40792,7 @@ var builds = [
         "Цветок ночи,Ткач зла,Синяя луна,Красная луна",
         "Демоническая кираса разрушения,Мантия Духа пламени,Таинственный боевой доспех,Доспехи хранителя",
         "Шлем Истинного провидца,Сияние мира,Завеса звезд,Маска вампира",
-        "Святое кольцо,Акс 9,Роза Видара,Ползучий прилив",
+        "Святое кольцо,Аромат преданности,Роза Видара,Ползучий прилив",
         "Расплавленный колдун SP,Горец-воин SP,Адское ядро,Фанатик SP"
     ],
 	[
@@ -40800,9 +40800,9 @@ var builds = [
         "Сияние рассвета,Часы,Полнолуние",
         "3",
         "3",
-        "Оружие 9,Костедробящий молот,Убийца демонов",
+        "Великий клинок забвения,Костедробящий молот,Убийца демонов",
         "Демоническая кираса разрушения,Благословение Тиамат,Кольчуга Солнечного Поклонника",
-        "Головной убор 9,Ярость Тюра,Маска вампира",
+        "Клетка устрашающего черепа,Ярость Тюра,Маска вампира",
         "Колокол эха Хексен,Кровопьющий шип,Ангел бедствия,Лезвие воспоминаний",
         "Адский пес SP,Амазонка-чемпион SP,Сталегривый оборотень,Наемник пустыни"
     ],
@@ -40847,7 +40847,7 @@ var builds = [
         "Чудесный посох,Красная луна,Ткач зла,Цветок ночи",
         "Ритуал замешательства,Сумеречный страж,Мантия Духа пламени",
         "Головной убор 10,Шляпа Охотника на демонов,Завеса звезд",
-        "Ползучий прилив,Божественные сапоги,Роза Видара,Акс 10",
+        "Ползучий прилив,Божественные сапоги,Роза Видара,Фолиант первопроходца",
         "Избавитель,Горец-воин SP,Фанатик SP"
     ],
 	[
@@ -40858,7 +40858,7 @@ var builds = [
         "Страж печати,Молот Мимира,Кипящая чешуя",
         "Доспехи хранителя,Благословение Тиамат,Демоническая кираса разрушения",
         "Шлем Энея,Ярость Тюра,Маска вампира,Шлем Истинного провидца",
-        "Акс 10,Лезвие воспоминаний,Апексовые сапоги",
+        "Фолиант первопроходца,Лезвие воспоминаний,Апексовые сапоги",
         "Клыкастый страж,Покоритель клыков,Сталегривый оборотень,Костяной дино SP"
     ],
 	[
@@ -40869,7 +40869,7 @@ var builds = [
         "Рагнарёк,Копье сокрушения,Рев титана",
         "Последние обряды,Панцирь Мохового винограда,Дар глубин",
         "Зов вечности,Тень ночной совы,Снежная шапочка",
-        "Акс 10,Астральный Тессеракт,Лезвие воспоминаний",
+        "Фолиант первопроходца,Астральный Тессеракт,Лезвие воспоминаний",
         "Солдат-драконианец SP,Гигантский всадник-ящерица,Покоритель клыков,Боевой сокол"
     ],
 	[
@@ -40880,7 +40880,7 @@ var builds = [
         "Божественный скипетр",
         "Галактический плащ,Ряса Богини,Мантия Теннио,Мантия Духа пламени",
         "Шляпа Охотника на демонов,Меховые наушники,Завеса звезд,Головной убор Теннио",
-        "Акс 10,Бриллиант измерения,Святое кольцо,Проницательность Серого кардинала",
+        "Фолиант первопроходца,Бриллиант измерения,Святое кольцо,Проницательность Серого кардинала",
         "Расплавленный колдун,Темный алхимик SP,Небесный лучник SP,Сестра воздаяния"
     ],
 	[
@@ -41213,7 +41213,7 @@ var SPbuilds = [
         "Сбалансированный клинок,Клятва справедливости",
         "Благословение Тиамат,Демоническая кираса разрушения,Сумеречная броня,Последние обряды",
         "Джаглер,Шлем Энея,Крылатый шлем сумерек,Перьевая корона Ньорда",
-        "Божественные сапоги,Акс 9,Ботинки духа,Медаль кузнеца",
+        "Божественные сапоги,Аромат преданности,Ботинки духа,Медаль кузнеца",
         "Чудище-лобстер SP,Рыцарь на механическом драконе SP,Ламия темного прилива,Сталегривый оборотень"
     ],
 	[

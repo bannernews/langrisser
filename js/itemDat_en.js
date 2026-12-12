@@ -689,8 +689,8 @@ var itemDat = [
         "accs"
     ],
 	[
-        "Акс 9",
-        "---",
+        "Аромат преданности",
+        "Scent of Devotion",
         "accessoir",
         "",
         "",
@@ -703,8 +703,8 @@ var itemDat = [
         "accs"
     ],
 	[
-        "Акс 10",
-        "---",
+        "Фолиант первопроходца",
+        "Trailseeker's Tome",
         "accessoir",
         "",
         "75",
@@ -1305,8 +1305,8 @@ var itemDat = [
         "heavy"
     ],
 	[
-        "Броня 9",
-        "---",
+        "Куртка корсара Черного паруса",
+        "Black-Sail Corsair Coat",
         "body",
         "509",
         "",
@@ -1319,8 +1319,8 @@ var itemDat = [
         "light"
     ],
 	[
-        "Броня 10",
-        "---",
+        "Броня мириад змеев",
+        "Myriad Serpent Armor",
         "body",
         "509",
         "",
@@ -1907,8 +1907,8 @@ var itemDat = [
         "cloth"
     ],
 	[
-        "Головной убор 9",
-        "---",
+        "Клетка устрашающего черепа",
+        "Dreadskull Cage",
         "hat",
         "583",
         "",
@@ -1921,8 +1921,8 @@ var itemDat = [
         "heavy"
     ],
 	[
-        "Головной убор 10",
-        "---",
+        "Цветочная грибная шляпа",
+        "Floral Mushroom Hat",
         "hat",
         "364",
         "",
@@ -2761,8 +2761,8 @@ var itemDat = [
         "lance"
     ],
 	[
-        "Оружие 9",
-        "---",
+        "Великий клинок забвения",
+        "Oblivion Greatblade",
         "weapon",
         "437",
         "107",
@@ -2775,8 +2775,8 @@ var itemDat = [
         "sword"
     ],
 	[
-        "Оружие 10",
-        "---",
+        "Костяной шип души",
+        "Bone Soulspike",
         "weapon",
         "",
         "96",
