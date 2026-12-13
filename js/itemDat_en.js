@@ -716,6 +716,20 @@ var itemDat = [
         "ATK and INT +8%. When using a skill, gains 1 stack of [Grimoire Charge]. Gains an additional stack for every turn of the skill's cooldown (max 3). Cannot be dispelled. When receiving healing or a [shield], consumes 1 stack to reduce the cooldown of the skill with the longest cooldown by 1 and remove 1 debuff.",
         "accs"
     ],
+	[
+        "Акс 11",
+        "---",
+        "accessoir",
+        "",
+        "75",
+        "75",
+        "",
+        "",
+        "",
+        "АТК и ИНТ +5%. В конце хода накладывает эффект [светлячок] на всех врагов в радиусе 3 клеток: при получении критического урона игнорируется 8% ЗАЩ. За каждого союзника с эффектом [светлячок] вероятность получения критического удара увеличивается на 15%. Этот эффект снимается при получении критического урона (нельзя заимунить или снять).",
+        "ATK and INT +5%. At the end of the turn, applies the [Firefly] effect to all enemies within a 3-tile radius: when taking critical damage, 8% of DEF is ignored. For each ally with the [Firefly] effect, the chance of receiving a critical hit increases by 15%. This effect is removed when taking critical damage (it cannot be blocked by immunity or dispelled).",
+        "accs"
+    ],
     [
         "Броня Энея",
         "Aeneas' Armor",
@@ -1332,6 +1346,20 @@ var itemDat = [
         "HP +10%. When actively attacking, if the target has a debuff before combat begins, deals fixed damage equal to 0.5x MDEF. Damage taken during combat is reduced by 15%. All this effects increases once for each additional debuff (up to a maximum of 3 times).",
         "light"
     ],
+	[
+        "Броня 11",
+        "---",
+        "body",
+        "437",
+        "",
+        "",
+        "65",
+        "",
+        "",
+        "ОЗ и ЗАЩ +5%. При вступлении в бой получает Щит равный 15% от макс. ОЗ юнита, не может быть снят.",
+        "HP and DEF +5%. When entering battle, the unit gains a Shield equal to 15% of max HP; this Shield cannot be removed. ",
+        "heavy"
+    ],
     [
         "Шлем Энея",
         "Aeneas' Helmet",
@@ -1933,6 +1961,20 @@ var itemDat = [
         "ОЗ +10%. В конце хода, если юнит находится на местности 'Лес' или 'Пастбище', восстанавливает 15% потерянных ОЗ и получает 1 случайный эффект.",
         "HP +10%. At the end of the turn, if the unit is on 'Forest' or 'Plain terrain, it restores 15% of lost HP and gains 1 random effect.",
         "cloth"
+    ],
+	[
+        "Головной убор 11",
+        "---",
+        "hat",
+        "437",
+        "",
+        "",
+        "",
+        "59",
+        "",
+        "ОЗ +10%. При нанесении урона активной атакой есть 33% шанс снять с себя один дебафф и увеличить урон от следующей атаки на 5%. Этот эффект нельзя снять. За каждого юнита в радиусе 3 клеток шанс и количество дебаффов увеличивается. (максимальный шанс 100%, 3 дебаффа и увеличение урона на 15%.)",
+        "HP +10%. When dealing damage with an active attack, there is a 33% chance to remove one debuff from yourself and increase the damage of your next attack by 5%. This effect cannot be removed. For each unit within a 3-tile radius, both the chance and the number of debuffs removed increase (up to a maximum of 100% chance, 3 debuffs removed and a 15% increase in damage for the next attack).",
+        "light"
     ],
     [
         "Меч клятвы",
@@ -2787,6 +2829,20 @@ var itemDat = [
         "АТК +10%. При активной атаке и нанесении критического удара в бою  АТК/ИНТ противника -25%, АТК/ИНТ юнита +25%. Действует 2 хода.",
         "ATK +10%. When doing a critical hit in battle during an active attack, the enemy's ATK/INT decreases by 25% and the unit's ATK/INT increases by 25%. Lasts for 2 turns.",
         "dagger"
+    ],
+	[
+        "Оружие 11",
+        "---",
+        "weapon",
+        "",
+        "107",
+        "",
+        "",
+        "",
+        "43",
+        "АТК +10%. При использовании линейного АоЕ навыка урон увеличивается на 5%. За каждого пробитого врага урон следующему врагу увеличивается на 5% (максимум до 20%).",
+        "ATK +10%. When using a linear AoE skill, damage increases by 5%. For each enemy hit, the damage dealt to the next enemy increases by 5% (up to a maximum of 20%).",
+        "bow"
     ]
 ]
 

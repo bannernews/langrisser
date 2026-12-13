@@ -496,7 +496,22 @@ var persItemDat = [
         "65",
         "",
         "ОЗ +10%. Когда у любого врага есть эффект 'расколотое пламя', атака и интелект союзников в радиусе 2 клеток вокруг него увеличивается на 10%. После нанесения урону противнику получает эффект 'урон от следующего умения увеличивается на 25%'",
-        "Life +10%, When any enemy has [Destroyed Flame Pattern], allies within 2 blocks around it: 'Attack, Intelligence' increased by 10%. After causing skill damage to the enemy, get '25% increase in next skill damage'."
+        "HP +10%, When any enemy has [Destroyed Flame Pattern], allies within 2 blocks around it: 'Attack, Intelligence' increased by 10%. After causing skill damage to the enemy, get '25% increase in next skill damage'."
+    ],
+	[
+        "Сибель",
+        "Cybele",
+        "Глобал - 18.03.2026",
+        "Global - 18.03.2026",
+        "weapon",
+        "437",
+        "107",
+        "",
+        "",
+        "",
+        "",
+        "АТК +10%. При активной атаке и вступлении в бой уменьшает время перезарядки всех умений призванного [Когтистого дракона Войны] на 1. Если враг уничтожен и [Когтистый дракон Войны] уже совершил действие, он может совершить еще одно действие (срабатывает 1 раз за ход).",
+        "ATK +10%. When actively attacking and entering combat, the cooldown of all skills for the summoned [Battle Dragon] is reduced by 1. If an enemy is defeated and the [Battle Dragon] has already taken an action, he may perform an additional action (triggers once per turn)."
     ],
     [
         "Дихарт",

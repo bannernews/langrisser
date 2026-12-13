@@ -1938,6 +1938,21 @@ var persItemDat = [
         "МЗАЩ +5%. При инициировании боя вы можете атаковать первым, если у вас в 2 раза больше баффов, чем у противника.",
         "MDEF +5%. When initiating battle, if you have at least twice as many buffs as the enemy, you can attack first."
     ],
+	[
+        "Сибель",
+        "Cybele",
+        "Глобал - 18.03.2026",
+        "Global - 18.03.2026",
+        "weapon",
+        "437",
+        "107",
+        "",
+        "",
+        "",
+        "",
+        "АТК +10%. При активной атаке и вступлении в бой уменьшает время перезарядки всех умений призванного [Когтистого дракона Войны] на 1. Если враг уничтожен и [Когтистый дракон Войны] уже совершил действие, он может совершить еще одно действие (срабатывает 1 раз за ход).",
+        "ATK +10%. When actively attacking and entering combat, the cooldown of all skills for the summoned [Battle Dragon] is reduced by 1. If an enemy is defeated and the [Battle Dragon] has already taken an action, he may perform an additional action (triggers once per turn)."
+    ],
     [
         "Сигма",
         "Sigma",
