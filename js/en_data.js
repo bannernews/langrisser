@@ -38256,7 +38256,7 @@ var SPtalent = [
 	[
         "Скотт",
         "Сияющая клятва",
-        "При вступлении в бой получаемый урон снижается на 30%.<br>При наличии фракционного баффа АТК и ЗАЩ увеличиваются на 15%. Перед началом боя наносит фиксированный урон равный 1х АТК героя; если на поле боя есть другие союзники Легиона Славы, все союзники Легиона Славы наносят переб боем фиксированный урон равный 1х АТК героя, а после боя ОЗ всех союзников Легиона Славы восстанавливается на 1х АТК героя.",
+        "When entering combat, damage taken is reduced by 30%.<br>If a faction buff is active, ATK and DEF are increased by 15%. Before combat begins, the hero deals fixed damage equal to 1x ATK; if there are other 'Legion of Glory' allies on the battlefield, all 'Legion of Glory' allies deal fixed damage equal to 1x the hero's ATK before combat and after combat, the HP of all 'Legion of Glory' allies is restored by an amount equal to 1x the hero's ATK.",
 		"Shining Vow"
     ],
 	[
