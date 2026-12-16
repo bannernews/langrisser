@@ -4921,44 +4921,38 @@ var heroesDat2 = [
 	  ]
 ]
 
-function heroesView () {
-	var sd = document.getElementById('heroes_data');
-//	sd.innerHTML = '<table><tr><th>Имя героя</th><th>Бонд для ОЗ,ЗАЩ</th><th>Бонд для АТК/ИНТ</th><th>Нужен для бондов другим героям</th></tr>';
-	sd.innerHTML = "";
-	//sd.innerHTML = soldDat[111][8];
-	var i;
-	for (i=1;i<heroesDat.length;i++){
-		fact = heroesDat[i][2].split(",");
-		if (fact[0]!=""){
-				f2 = "her";
-				for (j=0;j<fact.length;j++){
-					f2 += ' ' + fact[j];
-				}
-			} else {f2 = "her";}
-		hreff = ('hero.html?name='+ heroesDat[i][0]).replace(/ /g,"%20");
-		if(heroesDat[i][0]=='Трансцендентный' || heroesDat[i][0]=='Суверен ледяной бездны'){f = 'font-size:11px;'}else if(heroesDat[i][0]=='Капитан Коммандо и Гений-малыш' || heroesDat[i][0]=='Птица с поломанным крылом'){f = 'font-size:9px;'}else{f = 'font-size:12px;'}
-		sd.innerHTML += '<div description="' + heroesDat[i][0] + '" class="' + f2 + ' ' + heroesDat[i][3] + ' ' + heroesDat[i][4] + ' ' + heroesDat[i][5] + ' ' + heroesDat[i][6] + '" style="display:block;height:135px;width:109px;float:left;"><div class="imgglow" style="display:block;"><a href="'+hreff+'"><img style="cursor:pointer;" height="100px" src="images/head/' + heroesDat[i][0] + '.png" title="' + heroesDat[i][0] + '"></a></div><div style="white-space:normal;' + f + 'width:95px;text-align:center;margin-top:-5px;">' + heroesDat[i][0] + '</div></div>';
-//		}
-	}
+function renderHeroes(dataArray) {
+    var sd = document.getElementById('heroes_data');
+    var htmlParts = [];
+
+    for (var i = 1; i < dataArray.length; i++) {
+        var hero = dataArray[i];
+        var name = hero[0];
+        var fact = hero[2].split(",");
+        var f2 = fact[0] !== "" ? "her " + fact.join(" ") : "her";
+        var hreff = ('hero.html?name=' + name).replace(/ /g, "%20");
+        
+        var fontSize = '12px';
+        if (name === 'Трансцендентный' || name === 'Суверен ледяной бездны') {
+            fontSize = '11px';
+        } else if (name === 'Капитан Коммандо и Гений-малыш' || name === 'Птица с поломанным крылом') {
+            fontSize = '9px';
+        }
+
+        htmlParts.push(
+            '<div description="' + name + '" class="' + f2 + ' ' + hero[3] + ' ' + hero[4] + ' ' + hero[5] + ' ' + hero[6] + '" style="display:block;height:135px;width:109px;float:left;">' +
+                '<div class="imgglow" style="display:block;">' +
+                    '<a href="' + hreff + '">' +
+                        '<img loading="lazy" style="cursor:pointer;" height="100px" src="images/head/' + name + '.png" title="' + name + '">' +
+                    '</a>' +
+                '</div>' +
+                '<div style="white-space:normal;font-size:' + fontSize + ';width:95px;text-align:center;margin-top:-5px;">' + name + '</div>' +
+            '</div>'
+        );
+    }
+
+    sd.innerHTML = htmlParts.join('');
 }
 
-function heroesView2 () {
-	var sd = document.getElementById('heroes_data');
-//	sd.innerHTML = '<table><tr><th>Имя героя</th><th>Бонд для ОЗ,ЗАЩ</th><th>Бонд для АТК/ИНТ</th><th>Нужен для бондов другим героям</th></tr>';
-	sd.innerHTML = "";
-	//sd.innerHTML = soldDat[111][8];
-	var i;
-	for (i=1;i<heroesDat2.length;i++){
-		fact = heroesDat2[i][2].split(",");
-		if (fact[0]!=""){
-				f2 = "her";
-				for (j=0;j<fact.length;j++){
-					f2 += ' ' + fact[j];
-				}
-			} else {f2 = "her";}
-		hreff = ('hero.html?name='+ heroesDat2[i][0]).replace(/ /g,"%20");
-		if(heroesDat2[i][0]=='Трансцендентный' || heroesDat2[i][0]=='Суверен ледяной бездны'){f = 'font-size:11px;'}else if(heroesDat2[i][0]=='Капитан Коммандо и Гений-малыш' || heroesDat2[i][0]=='Птица с поломанным крылом'){f = 'font-size:9px;'}else{f = 'font-size:12px;'}
-		sd.innerHTML += '<div description="' + heroesDat2[i][0] + '" class="' + f2 + ' ' + heroesDat2[i][3] + ' ' + heroesDat2[i][4] + ' ' + heroesDat2[i][5] + ' ' + heroesDat2[i][6] + '" style="display:block;height:135px;width:109px;float:left;"><div class="imgglow" style="display:block;"><a href="'+hreff+'"><img style="cursor:pointer;" height="100px" src="images/head/' + heroesDat2[i][0] + '.png" title="' + heroesDat2[i][0] + '"></a></div><div style="white-space:normal;' + f + 'width:95px;text-align:center;margin-top:-5px;">' + heroesDat2[i][0] + '</div></div>';
-//		}
-	}
-}
+function heroesView() { renderHeroes(heroesDat); }
+function heroesView2() { renderHeroes(heroesDat2); }
