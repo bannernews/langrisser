@@ -63,6 +63,21 @@ var persItemDat = [
         "ЗАЩ & МЗАЩ +5%. Крадёт 1 бафф у врага когда активно наносит урон. Все статы героя (кроме ОЗ) увеличиваются на 2% (максимально 10%) за каждую 1 [провокацию] у каждого врага на поле боя.",
         "DEF & MDEF +5%. When actively dealing damage, steal 1 enemy buff. For every enemy on the map with [Taunt], all stats except HP increase by 2% for this unit (up to 10%)."
     ],
+	[
+        "Агнес",
+        "Agnes",
+        "Глобал - 15.04.2027",
+        "Global - 15.04.2027",
+        "weapon",
+        "437",
+        "",
+        "107",
+        "",
+        "",
+        "",
+        "ИНТ +10%. После лечения союзника снимает 2 дебаффа. Дальность срабатывания таланта +2. Когда у юнита 2 и более баффов, получает иммунитет.",
+        "INT +10%. After healing an ally, removes 2 debuffs. Talent activation range +2. When the unit has 2 or more buffs, it gains immunity."
+    ],
     [
         "Аданкельмо",
         "Adankelmo",
@@ -2447,6 +2462,21 @@ var persItemDat = [
         "",
         "ОЗ +10%. Когда получает [пакт смерти], также получает [иммунитет] на 1 ход. Если во время действия [пакта смерти] получает урон, враг нанесший этот урон получат 'не может использовать активные навыки' на 2 хода, а Элвис восстанавливает 50% от аксимального ОЗ юнита.",
         "HP +10%. When receiving [Death Pact] also receives [Immunity] for 1 turn. If damage is taken while [Death Pact] is active, the enemy that dealt the damage obtain 'active skills disabled' for 2 turns and Elvis will recover 50% of the unit's maximum HP. "
+    ],
+	[
+        "Элейн",
+        "Elaine",
+        "Глобал - 15.04.2027",
+        "Global - 15.04.2027",
+        "weapon",
+        "437",
+        "107",
+        "",
+        "",
+        "",
+        "",
+        "АТК +10%. В начале каждого хода получает 3 стака [Героизм]. После нанесения урона наносит фиксированный урон равный 1х АТК. Если срабатывает дополнительный ход от таланта и враг был убит, [Героизм] больше не будет уменьшаться.",
+        "ATK +10%. At the start of each turn, gain 3 stacks of [Heroism]. After dealing damage, deal additional fixed damage equal to 1x ATK. If an extra turn is triggered by a talent and an enemy is defeated, [Heroism] will no longer decrease."
     ],
     [
         "Элисса",

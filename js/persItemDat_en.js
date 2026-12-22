@@ -48,6 +48,21 @@ var persItemDat = [
         "ОЗ +10%. Когда дружественный отряд заканчивают действие на [двери], он получат «АТК/ИНТ +20%», длится 2 раунда. Все вражеские войска, способ передвижения которых не [полет], проходя через местность в 2 клетках от [двери], потребляют дополнительно 1 очко движения.",
         "HP +10%. When a friendly unit ends on [door], they will receive 'ATK / INT + 20%', lasts 2 rounds. All enemy troops that has non [flying] move, while passing through terrain within 2 tiles of the [door] consume an additional 1 movement point."
     ],
+	[
+        "Агнес",
+        "Agnes",
+        "Глобал - 15.04.2027",
+        "Global - 15.04.2027",
+        "weapon",
+        "437",
+        "",
+        "107",
+        "",
+        "",
+        "",
+        "ИНТ +10%. После лечения союзника снимает 2 дебаффа. Дальность срабатывания таланта +2. Когда у юнита 2 и более баффов, получает иммунитет.",
+        "INT +10%. After healing an ally, removes 2 debuffs. Talent activation range +2. When the unit has 2 or more buffs, it gains immunity."
+    ],
     [
         "Ака",
         "Aka",
@@ -542,6 +557,21 @@ var persItemDat = [
         "",
         "ОЗ & ЗАЩ +5%. Подвергшись атаке и получив урон вы получаете также дальность навыка +1 и диапазон +1 в течении 1 хода.",
         "HP & DEF +5%. After taking damage from being attacked, gain 'Skill range +1 and Span +1' for 1 turn."
+    ],
+	[
+        "Элейн",
+        "Elaine",
+        "Глобал - 15.04.2027",
+        "Global - 15.04.2027",
+        "weapon",
+        "437",
+        "107",
+        "",
+        "",
+        "",
+        "",
+        "АТК +10%. В начале каждого хода получает 3 стака [Героизм]. После нанесения урона наносит фиксированный урон равный 1х АТК. Если срабатывает дополнительный ход от таланта и враг был убит, [Героизм] больше не будет уменьшаться.",
+        "ATK +10%. At the start of each turn, gain 3 stacks of [Heroism]. After dealing damage, deal additional fixed damage equal to 1x ATK. If an extra turn is triggered by a talent and an enemy is defeated, [Heroism] will no longer decrease."
     ],
     [
         "Элисса",
