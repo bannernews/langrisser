@@ -956,8 +956,8 @@ var soldDat = [
         "23",
         "3",
         "1",
-        "Получаемый урон снижается на 20%. Солдаты не умирают от смертельного удара, вместо этого восстанавливают 20% ОЗ и их макс. ОЗ снижается на 20%. Если у юнита нет дебаффов, снижение макс. ОЗ не происходит. Этот эффект срабатывает 1 раз за бой и может быть добавлен 1 раз за бой при убийстве врага демона. <a style='color:#d8c2a9;' target='blank' href='images/soldIcons/SP/Избавитель.jpg'>(Условия&nbsp;SP)</a>",
-        "Damage taken is reduced by 20%. Soldiers do not die from a lethal damage; instead, they recover 20% of their HP and their maximum HP is reduced by 20%. If a unit has no debuffs, this reduction of maximum HP does not occur. This effect can trigger once per battle and can be granted an additional time per battle when defeating a demon enemy. <a style='color:#d8c2a9;' target='blank' href='images/soldIcons/SP/Redeemer.jpg'>(SP&nbsp;terms)</a>",
+        "Получаемый урон снижается на 20%. Юнит не умирает от смертельного удара, вместо этого восстанавливает 20% ОЗ и макс. ОЗ солдат снижается на 20%. Если у юнита нет дебаффов, снижение макс. ОЗ не происходит. Этот эффект срабатывает 1 раз за бой и может быть добавлен 1 раз за бой при убийстве врага демона. <a style='color:#d8c2a9;' target='blank' href='images/soldIcons/SP/Избавитель.jpg'>(Условия&nbsp;SP)</a>",
+        "Damage taken is reduced by 20%. Unit doesn`t die from a lethal damage; instead, recover 20% of max. HP and soldiers maximum HP is reduced by 20%. If a unit has no debuffs, this reduction of maximum HP does not occur. This effect can trigger once per battle and can be granted an additional time per battle when defeating a demon enemy. <a style='color:#d8c2a9;' target='blank' href='images/soldIcons/SP/Redeemer.jpg'>(SP&nbsp;terms)</a>",
         "holy",
         "Анна,Крис,Ледин,Мариэль,Имир,Шурато,Рейга,Юлия,Светоносец,Саллун,Мари Роуз,Ллойд",
         "ходьба"
