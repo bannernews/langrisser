@@ -11,6 +11,18 @@
 		<link rel="stylesheet" type="text/css" href="slick/slick.css"/>
 		<link rel="stylesheet" type="text/css" href="css/main.css"/>
 	<link rel="stylesheet" type="text/css" href="slick/slick-theme.css"/>
+	<style>
+		/* Стили для холста со звёздочками поверх всей страницы */
+		#star-canvas {
+			position: fixed;
+			top: 0;
+			left: 0;
+			width: 100vw;
+			height: 100vh;
+			pointer-events: none; /* Клики проходят сквозь холст к меню и слайдеру */
+			z-index: 9999;        /* Поверх всего контента */
+		}
+	</style>
 <style>
 	td{
 		padding:1px;
@@ -22,6 +34,7 @@
 
 
 <body style="background-color: #629786;">
+<canvas id="star-canvas"></canvas>
 <div id="top" style="display:block;width:1320px;margin:0 auto;">
 	<div style="text-align:left;display:block;width:200px;float:left;">Русский | <a href="items_SP_en.html" style="color: antiquewhite;">English</a></div>
 	<div style="display:flex;width:30px;margin-left:650px;height:25px;"><a id="mobswap" href="items_SP_mob.html"><img src="images/mob.png" height="25px"></a></div>
@@ -92,6 +105,148 @@
 		<script src="js/slider.js"></script>
 	<script type="text/javascript">
 //		window.onload = persItemView('weapon');   //при загрузке страницы автоматически фильтр по оружию
+	</script>
+<script>
+		(function() {
+			const canvas = document.getElementById('star-canvas');
+			const ctx = canvas.getContext('2d');
+
+			let width = canvas.width = window.innerWidth;
+			let height = canvas.height = window.innerHeight;
+
+			window.addEventListener('resize', () => {
+				width = canvas.width = window.innerWidth;
+				height = canvas.height = window.innerHeight;
+			});
+
+			const stars = [];
+			let isDrawing = false;
+
+			// Цвета, подходящие к вашему оформлению (#629786 и #d8c2a9)
+			const colors = ['#ffffff', '#fff9c4', '#ffeb3b', '#faebd7', '#d8c2a9'];
+
+			function drawStar(ctx, x, y, size, color, alpha, rotation) {
+				ctx.save();
+				ctx.translate(x, y);
+				ctx.rotate(rotation);
+				ctx.globalAlpha = alpha;
+				ctx.fillStyle = color;
+
+				ctx.shadowColor = color;
+				ctx.shadowBlur = size * 1.5;
+
+				ctx.beginPath();
+				for (let i = 0; i < 4; i++) {
+					ctx.rotate(Math.PI / 2);
+					ctx.lineTo(0, -size);
+					ctx.quadraticCurveTo(0, 0, size, 0);
+				}
+				ctx.closePath();
+				ctx.fill();
+				ctx.restore();
+			}
+
+			class Star {
+				constructor(x, y, isMainClick = false) {
+					this.x = x;
+					this.y = y;
+					this.color = colors[Math.floor(Math.random() * colors.length)];
+					this.rotation = Math.random() * Math.PI;
+					this.alpha = 1;
+
+					if (isMainClick) {
+						this.size = 20 + Math.random() * 14;
+						this.vx = 0;
+						this.vy = 0;
+						this.decay = 0.04;
+						this.spin = 0.05;
+					} else {
+						this.size = 4 + Math.random() * 8;
+						const angle = Math.random() * Math.PI * 2;
+						const speed = 1 + Math.random() * 4;
+						this.vx = Math.cos(angle) * speed;
+						this.vy = Math.sin(angle) * speed;
+						this.decay = 0.02 + Math.random() * 0.02;
+						this.spin = (Math.random() - 0.5) * 0.2;
+					}
+				}
+
+				update() {
+					this.x += this.vx;
+					this.y += this.vy;
+					this.vx *= 0.96;
+					this.vy *= 0.96;
+					this.alpha -= this.decay;
+					this.rotation += this.spin;
+					if (this.size > 0.2) this.size *= 0.98;
+				}
+
+				draw() {
+					drawStar(ctx, this.x, this.y, this.size, this.color, this.alpha, this.rotation);
+				}
+			}
+
+			function spawnBurst(x, y) {
+				stars.push(new Star(x, y, true));
+				for (let i = 0; i < 6; i++) {
+					stars.push(new Star(x, y, false));
+				}
+			}
+
+			function spawnTrail(x, y) {
+				for (let i = 0; i < 3; i++) {
+					stars.push(new Star(x, y, false));
+				}
+			}
+
+			window.addEventListener('mousedown', (e) => {
+				isDrawing = true;
+				spawnBurst(e.clientX, e.clientY);
+			});
+
+			window.addEventListener('mousemove', (e) => {
+				if (isDrawing) {
+					spawnTrail(e.clientX, e.clientY);
+				}
+			});
+
+			window.addEventListener('mouseup', () => {
+				isDrawing = false;
+			});
+
+			window.addEventListener('touchstart', (e) => {
+				isDrawing = true;
+				const touch = e.touches[0];
+				spawnBurst(touch.clientX, touch.clientY);
+			});
+			window.addEventListener('touchmove', (e) => {
+				if (isDrawing) {
+					const touch = e.touches[0];
+					spawnTrail(touch.clientX, touch.clientY);
+				}
+			});
+			window.addEventListener('touchend', () => {
+				isDrawing = false;
+			});
+
+			function animate() {
+				ctx.clearRect(0, 0, width, height);
+
+				for (let i = stars.length - 1; i >= 0; i--) {
+					const s = stars[i];
+					s.update();
+					if (s.alpha <= 0) {
+						stars.splice(i, 1);
+					} else {
+						s.draw();
+					}
+				}
+
+				requestAnimationFrame(animate);
+			}
+
+			animate();
+		})();
 	</script>
 
 </body>
